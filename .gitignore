@@ -1,0 +1,37 @@
+# --- Odin Binaries ---
+# Compiled executables (Odin usually names the exe after the folder)
+*.exe
+*.bin
+# If you don't use extensions for binaries (Linux style):
+# It is often better to build into a /bin/ or /out/ folder and ignore that:
+bin/
+out/
+
+# --- Temporary/Intermediate Files ---
+# Odin's temporary object files and collections
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# --- OLS (Odin Language Server) ---
+# Project-specific OLS settings (if you don't want to share them)
+# Usually, it's okay to commit ols.json, but ignore the .ols/ cache if it exists.
+.ols/
+
+# --- Editor / OS Specific ---
+# Neovim / LazyVim swap and undo files
+*.swp
+*.swo
+.netrwhist
+undo/
+
+# CachyOS / Linux thumb caches and hidden files
+.DS_Store
+.directory
+.thumbnails/
+
+# --- Raylib / Graphics Specific ---
+# If your physics sim generates screenshots or logs
+screenshots/
+*.log
